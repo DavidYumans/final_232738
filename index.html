@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Calculadora de Descuentos</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="container">
+<h2>Calculadora de Descuentos</h2>
+
+
+<label>Descripción del Producto:</label>
+<input type="text" id="descripcion" placeholder="Ej. Camisa, Audífonos..." />
+
+
+<label>Precio Original:</label>
+<input type="number" id="precio" placeholder="Ingresa el precio" />
+
+
+<label>Descuento (%):</label>
+<input type="number" id="descuento" placeholder="Ej. 15" />
+
+
+<button onclick="calcularDescuento()">Aplicar Descuento</button>
+
+
+<div class="resultado" id="resultado"></div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
